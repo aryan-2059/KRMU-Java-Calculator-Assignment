@@ -11,6 +11,10 @@ A robust command-line interface (CLI) calculator built in Java. This application
 - **Error Handling:** robust logic to prevent Division by Zero errors.
 - **Menu-Driven:** Clean, looped interface for continuous calculations.
 
+## Screenshot
+
+![Working project screenshot](/Screenshot%202025-11-23%20024510.png)
+
 ## Usage Instructions
 
 1. **Compile:**
